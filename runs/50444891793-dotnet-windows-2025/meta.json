@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "label": "dotnet-windows-2025",
+  "status": "success",
+  "run_id": "50444891793",
+  "run_attempt": "1",
+  "sha": "9de8fd436b8b6116276b850f1d8e2c32ab9949f9",
+  "repository": "EvoMaxPC/Evoptimizeron2",
+  "runner_name": "GitHub Actions 1000002784",
+  "runner_os": "Windows",
+  "runner_image": "win25-vs2026",
+  "generated_utc": "2026-12-19T04:45:12Z",
+  "ref": "refs/heads/main",
+  "event": "push",
+  "files": 21
+}
