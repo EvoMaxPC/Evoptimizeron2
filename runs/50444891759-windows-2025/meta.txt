@@ -1,0 +1,13 @@
+﻿label=windows-2025
+runner_name=GitHub Actions 1000002783
+runner_os=Windows
+runner_arch=X64
+image_os=win25-vs2026
+image_version=20261213.340.1
+sha=9de8fd436b8b6116276b850f1d8e2c32ab9949f9
+run_id=50444891759
+arch=AMD64
+os_caption=Microsoft Windows Server 2025 Datacenter
+build=26100
+edition_id=ServerDatacenter
+installation_type=Server
