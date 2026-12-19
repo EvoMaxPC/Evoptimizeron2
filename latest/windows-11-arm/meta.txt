@@ -1,0 +1,13 @@
+﻿label=windows-11-arm
+runner_name=GitHub Actions 1000002780
+runner_os=Windows
+runner_arch=ARM64
+image_os=win11-vs2026-arm64
+image_version=20261213.244.1
+sha=9de8fd436b8b6116276b850f1d8e2c32ab9949f9
+run_id=50444891759
+arch=ARM64
+os_caption=Microsoft Windows 11 Enterprise
+build=26200
+edition_id=Enterprise
+installation_type=Client

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "label": "windows-11-arm",
+  "status": "success",
+  "run_id": "50444891759",
+  "run_attempt": "1",
+  "sha": "9de8fd436b8b6116276b850f1d8e2c32ab9949f9",
+  "repository": "EvoMaxPC/Evoptimizeron2",
+  "runner_name": "GitHub Actions 1000002780",
+  "runner_os": "Windows",
+  "runner_image": "win11-vs2026-arm64",
+  "generated_utc": "2026-12-19T04:48:23Z",
+  "ref": "refs/heads/main",
+  "event": "push",
+  "files": 4
+}
